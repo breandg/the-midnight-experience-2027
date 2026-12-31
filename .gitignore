@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+.DS_Store
+*.log
+tsconfig.tsbuildinfo
+
+# Private source assets — never commit or publish visiting card
+LOGO/
+*Screenshot*
+*visiting*
+*Visiting*
