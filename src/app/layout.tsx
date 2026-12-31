@@ -1,35 +1,27 @@
 import type { Metadata, Viewport } from "next";
-import { Cinzel, Inter, Noto_Sans_Devanagari, Playfair_Display } from "next/font/google";
+import "@fontsource/playfair-display/latin-400.css";
+import "@fontsource/playfair-display/latin-500.css";
+import "@fontsource/playfair-display/latin-600.css";
+import "@fontsource/playfair-display/latin-700.css";
+import "@fontsource/playfair-display/latin-400-italic.css";
+import "@fontsource/playfair-display/latin-500-italic.css";
+import "@fontsource/cinzel/latin-400.css";
+import "@fontsource/cinzel/latin-500.css";
+import "@fontsource/cinzel/latin-600.css";
+import "@fontsource/cinzel/latin-700.css";
+import "@fontsource/inter/latin-300.css";
+import "@fontsource/inter/latin-400.css";
+import "@fontsource/inter/latin-500.css";
+import "@fontsource/inter/latin-600.css";
+import "@fontsource/noto-sans-devanagari/devanagari-400.css";
+import "@fontsource/noto-sans-devanagari/devanagari-500.css";
+import "@fontsource/noto-sans-devanagari/devanagari-600.css";
+import "@fontsource/noto-sans-devanagari/devanagari-700.css";
+import "@fontsource/noto-sans-devanagari/latin-400.css";
+import "@fontsource/noto-sans-devanagari/latin-500.css";
+import "@fontsource/noto-sans-devanagari/latin-600.css";
+import "@fontsource/noto-sans-devanagari/latin-700.css";
 import "./globals.css";
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
-  variable: "--font-serif",
-  display: "swap"
-});
-
-const cinzel = Cinzel({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-display",
-  display: "swap"
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  variable: "--font-sans",
-  display: "swap"
-});
-
-const devanagari = Noto_Sans_Devanagari({
-  subsets: ["devanagari"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-hindi",
-  display: "swap"
-});
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://the-midnight-experience-2027.netlify.app";
 
@@ -66,10 +58,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="hi"
-      className={`${playfair.variable} ${cinzel.variable} ${inter.variable} ${devanagari.variable}`}
-    >
+    <html lang="hi">
       <body>{children}</body>
     </html>
   );

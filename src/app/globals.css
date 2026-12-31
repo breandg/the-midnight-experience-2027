@@ -6,6 +6,10 @@
    ============================================================ */
 
 :root {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-hindi: "Noto Sans Devanagari", "Inter", sans-serif;
   --bg: #07070a;
   --bg-elevated: #0e0d12;
   --bg-card: #121116;
